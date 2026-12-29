@@ -1200,3 +1200,207 @@ body.truf-theme .modal-card {
   font-size: 1.05rem !important;
   padding: 0.3rem 0.5rem !important;
 }
+
+/* =============================================
+   8. MOBILE RESPONSIVE FIXES (GAPLE & TRUF)
+   ============================================= */
+
+@media (max-width: 580px) {
+  .dashboard-body {
+    padding-left: 0.75rem !important;
+    padding-right: 0.75rem !important;
+  }
+
+  .dashboard-body .card {
+    padding: 0.9rem 0.85rem !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .score-inputs {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 0.5rem !important;
+  }
+
+  .score-input-row {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    padding: 0.5rem !important;
+    gap: 0.45rem !important;
+  }
+
+  .score-player-name {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    gap: 0.25rem !important;
+  }
+
+  .score-player-name .player-badge {
+    max-width: 100% !important;
+    min-width: 0 !important;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-size: 0.82rem !important;
+    padding: 0.25rem 0.5rem !important;
+  }
+
+  .score-input-control {
+    width: 100% !important;
+    min-width: 0 !important;
+    gap: 0.35rem !important;
+  }
+
+  .score-input-control .btn-minus-toggle {
+    width: 34px !important;
+    height: 36px !important;
+    flex-shrink: 0 !important;
+    padding: 0 !important;
+  }
+
+  .score-input-field {
+    flex: 1 1 0% !important;
+    width: 0 !important;
+    min-width: 0 !important;
+    height: 36px !important;
+    font-size: 1.1rem !important;
+  }
+
+  .lb-item {
+    min-width: 0 !important;
+    gap: 0.5rem !important;
+    padding: 0.65rem 0.75rem !important;
+  }
+
+  .lb-info {
+    min-width: 0 !important;
+    overflow: hidden;
+  }
+
+  .lb-name {
+    min-width: 0 !important;
+    overflow: hidden;
+  }
+}
+
+@media (max-width: 560px) {
+  .truf-shell {
+    padding-left: 0.75rem !important;
+    padding-right: 0.75rem !important;
+  }
+
+  .truf-topbar {
+    grid-template-columns: auto 1fr !important;
+    row-gap: 0.55rem !important;
+    column-gap: 0.5rem !important;
+  }
+
+  .truf-topbar .mode-switcher {
+    grid-column: 1 / -1 !important;
+    max-width: 100% !important;
+  }
+
+  .truf-topbar-actions {
+    flex-wrap: wrap !important;
+    justify-content: flex-end !important;
+    gap: 0.35rem !important;
+  }
+
+  .truf-scoreboard {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 0.5rem !important;
+  }
+
+  .truf-score-tile {
+    min-width: 0 !important;
+    padding: 0.5rem 0.6rem !important;
+    gap: 0.35rem !important;
+  }
+
+  .truf-tile-name {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 480px) {
+  body.truf-theme .truf-card {
+    padding: 0.85rem 0.75rem !important;
+  }
+
+  .truf-card-header {
+    flex-wrap: wrap !important;
+    gap: 0.45rem !important;
+  }
+
+  .truf-title-group {
+    min-width: 0 !important;
+    flex-wrap: wrap !important;
+    gap: 0.35rem !important;
+  }
+
+  .truf-player-row {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0.5rem !important;
+    padding: 0.65rem 0.7rem !important;
+  }
+
+  .truf-row-left {
+    min-width: 0 !important;
+    width: 100% !important;
+    gap: 0.6rem !important;
+  }
+
+  .truf-row-name {
+    min-width: 0 !important;
+    flex: 1 !important;
+    flex-wrap: wrap !important;
+    font-size: 0.96rem !important;
+  }
+
+  .truf-controls {
+    width: 100% !important;
+    justify-content: space-between !important;
+    gap: 0.4rem !important;
+  }
+
+  .truf-step-val-btn {
+    height: 42px !important;
+    min-width: 50px !important;
+    font-size: 1.15rem !important;
+  }
+
+  .truf-suit-group {
+    gap: 0.25rem !important;
+    flex-shrink: 0 !important;
+  }
+
+  .truf-suit-btn {
+    width: 42px !important;
+    height: 42px !important;
+    font-size: 1.2rem !important;
+  }
+
+  .truf-book-btn {
+    height: 42px !important;
+    padding: 0 0.65rem !important;
+    font-size: 0.82rem !important;
+  }
+
+  .truf-res-pill {
+    margin-left: auto !important;
+  }
+
+  .truf-summary-strip {
+    padding: 0.55rem 0.7rem !important;
+    font-size: 0.84rem !important;
+  }
+
+  .truf-actions-row {
+    gap: 0.5rem !important;
+  }
+}
