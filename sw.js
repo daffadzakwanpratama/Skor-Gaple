@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gaple-tracker-v31';
+const CACHE_NAME = 'gaple-tracker-v32';
 
 const ASSETS = [
   './',
@@ -6,7 +6,7 @@ const ASSETS = [
   './truf.html',
   './css/style.css?v=11.0',
   './css/truf.css?v=37.0',
-  './css/neobrutalism.css?v=1.5',
+  './css/neobrutalism.css?v=1.6',
   './js/app.js?v=13.0',
   './js/truf.js?v=23.0',
   './js/leaves-init.js?v=1.0',
